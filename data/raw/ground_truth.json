@@ -1,0 +1,32 @@
+{
+  "data_end_ist": "2026-12-06T23:59:59+05:30",
+  "installs_from": "2026-06-01",
+  "installs_to": "2026-12-06",
+  "real_users": 23023,
+  "qa_users": 60,
+  "planted_effects": {
+    "onboarding_redesign": {
+      "date": "2026-09-01",
+      "version": "3.3.0",
+      "onboarding_rate_before": "about 0.62 (+0.03 iOS)",
+      "onboarding_rate_after": "about 0.75 (+0.03 iOS)"
+    },
+    "android_checkin_bug": {
+      "from": "2026-10-05",
+      "to": "2026-10-18",
+      "version": "3.4.0",
+      "checkin_success_during_bug": 0.25,
+      "normal": 0.88
+    },
+    "channel_engagement_multiplier": {
+      "organic": 1.1,
+      "app_store_search": 1.0,
+      "paid_social": 0.72,
+      "referral": 1.45,
+      "influencer": 0.85
+    },
+    "reminder_set": "causal: engagement x1.6",
+    "invite_sent": "correlated only, no causal effect",
+    "theme_changed": "no effect (decoy)"
+  }
+}
